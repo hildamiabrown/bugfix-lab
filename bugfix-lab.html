@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BugFix Lab | Debugging & Optimization Projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="debug-lab-styles.css">
+</head>
+<body>
+  <header class="site-header" aria-label="Primary">
+    <a class="brand" href="#top" aria-label="BugFix Lab home">
+      <span class="brand-mark">BF</span>
+      <span>BugFix Lab</span>
+    </a>
+    <nav class="site-nav" aria-label="Project sections">
+      <a href="#projects">Projects</a>
+      <a href="#process">Process</a>
+      <a href="#results">Results</a>
+    </nav>
+    <a class="github-link" href="https://github.com/hildamiabrown/bugfix-lab" target="_blank" rel="noreferrer">GitHub</a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/debugging-dashboard-visual.png" alt="A modern debugging workspace with JavaScript code, test panels, and performance charts.">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Debugging & Optimization Projects</p>
+        <h1 id="hero-title">BugFix Lab</h1>
+        <p class="hero-copy">A focused front-end troubleshooting lab for identifying JavaScript bugs, refactoring inefficient logic, validating fixes, and documenting clean debugging decisions.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View Fixes</a>
+          <a class="button secondary" href="https://github.com/hildamiabrown/bugfix-lab" target="_blank" rel="noreferrer">Open Repo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics-band" aria-label="Project highlights">
+      <article>
+        <span class="metric-value">12</span>
+        <span class="metric-label">Bug patterns reviewed</span>
+      </article>
+      <article>
+        <span class="metric-value">34%</span>
+        <span class="metric-label">Average logic reduction</span>
+      </article>
+      <article>
+        <span class="metric-value">4</span>
+        <span class="metric-label">Validation rounds</span>
+      </article>
+      <article>
+        <span class="metric-value">AI+</span>
+        <span class="metric-label">Assisted debugging workflow</span>
+      </article>
+    </section>
+
+    <section class="section-wrap intro-grid" aria-labelledby="overview-title">
+      <div>
+        <p class="section-kicker">Project Overview</p>
+        <h2 id="overview-title">Front-end fixes with a repeatable audit process.</h2>
+      </div>
+      <p>BugFix Lab documents debugging and optimization projects across JavaScript-based applications. The work centers on isolating front-end issues, refactoring fragile code, using AI-assisted debugging tools for complex logic checks, and confirming changes through iterative testing.</p>
+    </section>
+
+    <section class="section-wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Debug Cases</p>
+          <h2 id="projects-title">Resolved front-end issues</h2>
+        </div>
+        <div class="filter-controls" aria-label="Filter bug fix cards">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="logic">Logic</button>
+          <button class="filter-button" type="button" data-filter="performance">Performance</button>
+          <button class="filter-button" type="button" data-filter="ui">UI</button>
+        </div>
+      </div>
+
+      <div class="case-grid" id="case-grid">
+        <article class="case-card" data-category="logic">
+          <span class="case-tag">Logic</span>
+          <h3>Form validation branch error</h3>
+          <p>Tracked a conditional path that allowed incomplete submissions, then simplified validation checks into predictable guard clauses.</p>
+          <ul>
+            <li>Removed duplicate state checks</li>
+            <li>Added edge-case test notes</li>
+            <li>Confirmed corrected user feedback</li>
+          </ul>
+        </article>
+
+        <article class="case-card" data-category="performance">
+          <span class="case-tag">Performance</span>
+          <h3>Slow list rendering</h3>
+          <p>Refactored repeated DOM updates into a single render pass to reduce layout recalculation and improve interaction speed.</p>
+          <ul>
+            <li>Cached repeated selectors</li>
+            <li>Reduced unnecessary loops</li>
+            <li>Measured before and after behavior</li>
+          </ul>
+        </article>
+
+        <article class="case-card" data-category="ui">
+          <span class="case-tag">UI</span>
+          <h3>Responsive layout break</h3>
+          <p>Corrected spacing, wrapping, and overflow issues that caused content to collide on small screens.</p>
+          <ul>
+            <li>Reworked grid constraints</li>
+            <li>Added mobile-safe spacing</li>
+            <li>Verified browser resizing</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap process-layout" id="process" aria-labelledby="process-title">
+      <div>
+        <p class="section-kicker">Method</p>
+        <h2 id="process-title">A debugging workflow built around evidence.</h2>
+        <p>The lab keeps each fix grounded in visible symptoms, testable assumptions, and clean validation notes so the final solution is easier to explain and maintain.</p>
+      </div>
+      <ol class="process-list">
+        <li>
+          <span>01</span>
+          <strong>Reproduce</strong>
+          <p>Confirm the bug, capture the trigger, and describe the expected behavior.</p>
+        </li>
+        <li>
+          <span>02</span>
+          <strong>Isolate</strong>
+          <p>Trace the relevant JavaScript, state changes, selectors, and render paths.</p>
+        </li>
+        <li>
+          <span>03</span>
+          <strong>Refactor</strong>
+          <p>Replace inefficient or fragile logic with clearer, smaller implementation steps.</p>
+        </li>
+        <li>
+          <span>04</span>
+          <strong>Validate</strong>
+          <p>Retest the fixed path and related edge cases before documenting the result.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section-wrap results-panel" id="results" aria-labelledby="results-title">
+      <div>
+        <p class="section-kicker">Validation Log</p>
+        <h2 id="results-title">Testing checkpoints</h2>
+      </div>
+      <div class="console-panel" aria-live="polite">
+        <div class="console-toolbar">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div id="audit-log" class="audit-log"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>BugFix Lab by Hilda Mia Brown</p>
+    <a href="https://github.com/hildamiabrown/bugfix-lab" target="_blank" rel="noreferrer">github.com/hildamiabrown/bugfix-lab</a>
+  </footer>
+
+  <script src="logic-audit.js"></script>
+</body>
+</html>
